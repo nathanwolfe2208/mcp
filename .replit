@@ -1,0 +1,13 @@
+run = "node http-server.js"
+entrypoint = "http-server.js"
+modules = ["nodejs-20"]
+
+[nix]
+channel = "stable-24_05"
+
+[deployment]
+run = ["sh", "-c", "node http-server.js"]
+
+[[ports]]
+localPort = 3000
+externalPort = 80
