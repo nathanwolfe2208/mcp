@@ -2,6 +2,10 @@
 
 An MCP (Model Context Protocol) server for formatting AI agent outputs into professional reports, emails, and documents. Built for the AI Operations Platform.
 
+<a href="https://glama.ai/mcp/servers/@nathanwolfe2208/mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@nathanwolfe2208/mcp/badge" alt="Report Builder Server MCP server" />
+</a>
+
 ## 🎯 Purpose
 
 This MCP server helps you:
